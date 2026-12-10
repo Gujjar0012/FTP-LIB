@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-10T23:05:00+05:30",
-  "versionCode": 20,
-  "versionName": "2.0.0",
+  "updated_at": "2026-12-11T00:50:00+05:30",
+  "versionCode": 21,
+  "versionName": "2.1.0",
   "autoInstall": true,
   "forceUpdate": false,
-  "apkUrl": "https://raw.githubusercontent.com/Gujjar0012/FTP-LIB/main/releases/FTP-v2.0.0.apk",
+  "apkUrl": "https://github.com/Gujjar0012/FTP-LIB/releases/download/V1/FTPRooT.apk",
   "apkSha256": "",
-  "changelog": "• Integrated Schema v1 AI Auto-Flasher (Zygisk Next, HMA OSS, Always Strong)\n• Auto HMA-OSS Config & TrickyStore Keybox Sync\n• 120Hz Obsidian-Gold UI & Silent Root Auto-OTA",
+  "changelog": "• Ultra HDR + 120 FPS & 165Hz Binder Watchdog\n• Cloud Auto-Sync for lib1.so\n• 10-Vector High-Level Root Detection Shield\n• AES-256-GCM RAM-Only Encrypted Scripts",
   "target_packages": [
     "com.pubg.imobile"
   ],
@@ -62,14 +62,8 @@
   },
   "assets": [
     {
-      "name": "inject.sh",
-      "url": "https://raw.githubusercontent.com/Gujjar0012/FTP-LIB/main/bin/inject.sh",
-      "sha256": "",
-      "executable": true
-    },
-    {
-      "name": "AndKittyInjector",
-      "url": "https://raw.githubusercontent.com/Gujjar0012/FTP-LIB/main/bin/AndKittyInjector",
+      "name": "lib1.so",
+      "url": "https://github.com/Gujjar0012/FTP-LIB/releases/download/V1/lib1.so",
       "sha256": "",
       "executable": true
     }
