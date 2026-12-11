@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-11T00:50:00+05:30",
-  "versionCode": 22,
-  "versionName": "2.0.2",
+  "versionCode": 23,
+  "versionName": "2.0.1",
   "autoInstall": true,
   "forceUpdate": false,
-  "apkUrl": "https://github.com/Gujjar0012/FTP-LIB/releases/download/V1/FTPRooT.apk",
+  "apkUrl": "https://github.com/Gujjar0012/FTP-LIB/releases/download/V1/app-release_sign.apk",
   "apkSha256": "",
   "changelog": "• Ultra HDR + 120 FPS & 165Hz Binder Watchdog\n• Cloud Auto-Sync for lib1.so\n• 10-Vector High-Level Root Detection Shield\n• AES-256-GCM RAM-Only Encrypted Scripts",
   "target_packages": [
