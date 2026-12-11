@@ -7,7 +7,7 @@
   "forceUpdate": false,
   "apkUrl": "https://github.com/Gujjar0012/FTP-LIB/releases/download/V1/app-release_sign.apk",
   "apkSha256": "",
-  "changelog": "• Update New Version Released For More Better Experience",
+  "changelog": "• Update New Version Released For More Better Experience.    • Fixes Some Bugs & Glitches.     • Optimized and Smooth ",
   "target_packages": [
     "com.pubg.imobile"
   ],
